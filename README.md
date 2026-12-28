@@ -32,9 +32,9 @@ i build agentic systems and developer tools at [juspay](https://juspay.io). righ
 </h2>
 
 <!-- notes:start -->
+<a href="https://www.youtube.com/shorts/P_zwgQeBX3c">Why the browser thinks &quot;chucknorris&quot; is red</a> <sub>video&nbsp;·&nbsp;dec&nbsp;2026</sub><br>
+<a href="https://www.youtube.com/watch?v=4CE98Xry47Q">Search Smuggling: Why AI Research Finds What It Expects</a> <sub>video&nbsp;·&nbsp;dec&nbsp;2026</sub><br>
 <a href="https://www.youtube.com/watch?v=g1TLE6aTXnE">Why a 120B Model Runs Faster Than a 7B</a> <sub>video&nbsp;·&nbsp;dec&nbsp;2026</sub><br>
-<a href="https://www.youtube.com/watch?v=XLPyo0Ty_8c">Reconciliation: When Two Databases Disagree</a> <sub>video&nbsp;·&nbsp;dec&nbsp;2026</sub><br>
-<a href="https://www.youtube.com/watch?v=8N3w_nMkdAE">2PC vs Saga vs Outbox (They're Not 3 Choices)</a> <sub>video&nbsp;·&nbsp;nov&nbsp;2026</sub><br>
 <a href="https://harshpreet.com/blog/event-based-concurrency">The Hidden Genius of Event Based Concurrency</a> <sub>post&nbsp;·&nbsp;jul&nbsp;2025</sub><br>
 <a href="https://harshpreet.com/blog/operating-system-concepts">All the Operating System Concepts You Need to Know.</a> <sub>post&nbsp;·&nbsp;feb&nbsp;2025</sub><br>
 <a href="https://harshpreet.com/blog/dijkstras-algorithm">Dijkstra's Algorithm is Actually Super Simple</a> <sub>post&nbsp;·&nbsp;jan&nbsp;2025</sub>
