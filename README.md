@@ -32,9 +32,9 @@ i build agentic systems and developer tools at [juspay](https://juspay.io). righ
 </h2>
 
 <!-- notes:start -->
+<a href="https://www.youtube.com/shorts/sLoxwPkKs7I">Y2K is still in your code: 68 means 2068, 69 means 1969</a> <sub>video&nbsp;·&nbsp;dec&nbsp;2026</sub><br>
 <a href="https://www.youtube.com/shorts/bSPxG_2JFwU">What incognito mode actually hides</a> <sub>video&nbsp;·&nbsp;dec&nbsp;2026</sub><br>
 <a href="https://www.youtube.com/watch?v=KenQJfqE7p4">Why AI Changes Its Answer (Even at Temperature 0)</a> <sub>video&nbsp;·&nbsp;dec&nbsp;2026</sub><br>
-<a href="https://www.youtube.com/shorts/fnZIT2Yd9Tc">Why GTA Online took minutes to load</a> <sub>video&nbsp;·&nbsp;dec&nbsp;2026</sub><br>
 <a href="https://harshpreet.com/blog/event-based-concurrency">The Hidden Genius of Event Based Concurrency</a> <sub>post&nbsp;·&nbsp;jul&nbsp;2025</sub><br>
 <a href="https://harshpreet.com/blog/operating-system-concepts">All the Operating System Concepts You Need to Know.</a> <sub>post&nbsp;·&nbsp;feb&nbsp;2025</sub><br>
 <a href="https://harshpreet.com/blog/dijkstras-algorithm">Dijkstra's Algorithm is Actually Super Simple</a> <sub>post&nbsp;·&nbsp;jan&nbsp;2025</sub>
